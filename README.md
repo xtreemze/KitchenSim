@@ -49,7 +49,7 @@ Prerequisites: Node.js 22+ and npm.
 ```bash
 git clone https://github.com/xtreemze/KitchenSim.git
 cd KitchenSim
-npm install --registry=https://registry.npmjs.org
+npm ci --registry=https://registry.npmjs.org
 npm run dev
 ```
 

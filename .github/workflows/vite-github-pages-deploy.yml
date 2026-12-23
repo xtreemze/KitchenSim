@@ -26,7 +26,7 @@ jobs:
         with:
           node-version: 22
       - name: Install dependencies from the public npm registry
-        run: npm install --registry=https://registry.npmjs.org --no-audit --no-fund
+        run: npm ci --registry=https://registry.npmjs.org --no-audit --no-fund
       - name: Type-check, test, and build
         run: npm run check
       - name: Configure Pages

@@ -20,21 +20,21 @@
   "author": "@xtreemze",
   "license": "SEE LICENSE IN LICENSE",
   "dependencies": {
-    "@babylonjs/core": "^7.37.0",
-    "@babylonjs/gui": "^7.37.0",
-    "@babylonjs/inspector": "^7.37.0",
-    "@babylonjs/loaders": "^7.37.0",
-    "@babylonjs/materials": "^7.37.0",
-    "@babylonjs/procedural-textures": "^7.37.0"
+    "@babylonjs/core": "^7.54.3",
+    "@babylonjs/gui": "^7.54.3",
+    "@babylonjs/inspector": "^7.54.3",
+    "@babylonjs/loaders": "^7.54.3",
+    "@babylonjs/materials": "^7.54.3",
+    "@babylonjs/procedural-textures": "^7.54.3"
   },
   "devDependencies": {
     "@types/jest": "^29.5.14",
-    "@types/node": "^22.10.1",
-    "@typescript-eslint/eslint-plugin": "^8.16.0",
-    "@typescript-eslint/parser": "^8.16.0",
-    "eslint": "^9.15.0",
+    "@types/node": "^22.20.8",
+    "@typescript-eslint/eslint-plugin": "^8.77.0",
+    "@typescript-eslint/parser": "^8.77.0",
+    "eslint": "^9.39.5",
     "jest": "^29.7.0",
-    "typescript": "^5.7.2",
-    "vite": "^6.0.1"
+    "typescript": "^5.9.3",
+    "vite": "6.4.6"
   }
 }
